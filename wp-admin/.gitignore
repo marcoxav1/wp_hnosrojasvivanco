@@ -1,0 +1,19 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración sensible
+wp-config.php
+
+# Cache y temporales
+*.log
+*.tmp
+cache/
+*.zip
+
+# Archivos de usuario (subidas)
+wp-content/uploads/
+
+# Vendor o dependencias
+node_modules/
+vendor/
